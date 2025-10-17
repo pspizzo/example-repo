@@ -1,3 +1,3 @@
 # My Example Repo
 
-This is my repo.
+This is my repo. Take a look around.
